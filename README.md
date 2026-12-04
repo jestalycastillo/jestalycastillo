@@ -1,6 +1,1 @@
-# Meet Jestaly Castillo, Your Software Engineer!
-
-[Portfolio](https://jestalycastillo.com)
-
-###### “Learning never exhausts the mind.”
-###### – Leonardo da Vinci.
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jestalycastillo&theme=0)](https://git-wrapped.com/profiles/jestalycastillo)
